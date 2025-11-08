@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback | Plasmo Fin</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Allan:wght@400;700&family=DM+Serif+Text:ital@0;1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v6.6.0/css/all.css" />
+</head>
+
+<body class="feedback">
+    <div class="feedback-container">
+        <h1><i class="fas fa-comments"></i> Share your Feedback</h1>
+        <p>We'd love to hear your thoughts and improve based on your suggestions.</p>
+
+        <form action="https://api.web3forms.com/submit" method="POST" class="feedback-form">
+            <input type="hidden" name="access_key" value="ca2b788f-f7f1-4aff-8368-b49983b3141f">
+
+            <div class="form-group">
+                <label for="name"><i class="fas fa-user"></i> Name</label>
+                <input type="text" name="name" id="name" placeholder="Enter your Name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email"><i class="fas fa-envelope"></i> Email</label>
+                <input type="email" name="email" id="email" placeholder="Enter your Email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="locality"><i class="fas fa-map-marker-alt"></i> Locality</label>
+                <input type="text" name="locality" id="locality" placeholder="Enter your Locality" required>
+            </div>
+
+            <div class="form-group">
+                <label for="river"><i class="fas fa-water"></i> Most Polluted River</label>
+                <input type="text" name="river" id="river" placeholder="Name the most polluted river in your locality" required>
+            </div>
+
+            <div class="form-group">
+                <label for="comments"><i class="fas fa-comments"></i> Comments</label>
+                <textarea name="comments" id="comments" placeholder="Write your message..." rows="4" required></textarea>
+            </div>
+
+            <button type="submit" class="btn"><i class="fas fa-paper-plane"></i> Submit Feedback</button>
+        </form>
+    </div>
+</body>
+
+</html>

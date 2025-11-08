@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>ZEN X | Order Page</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="order">
+    <!-- Animated background shapes -->
+    <div class="bg-shape shape1"></div>
+    <div class="bg-shape shape2"></div>
+    <div class="bg-shape shape3"></div>
+
+    <div class="order-form-container">
+        <form>
+            <div class="form-title">Order Online</div>
+
+            <div class="form-group">
+                <input type="text" id="name" class="form-input" placeholder=" " required>
+                <label for="name" class="form-label">Name</label>
+            </div>
+
+            <div class="form-group">
+                <input type="email" id="email" class="form-input" placeholder=" " required>
+                <label for="email" class="form-label">Email</label>
+            </div>
+
+            <div class="form-group">
+                <input type="tel" id="phone" class="form-input" pattern="[0-9]{10}" placeholder=" " required>
+                <label for="phone" class="form-label">Phone Number</label>
+            </div>
+
+            <div class="form-group">
+                <input type="number" id="quantity" class="form-input" min="1" placeholder=" " required>
+                <label for="quantity" class="form-label">Order Quantity</label>
+            </div>
+
+            <div class="form-group">
+                <input type="text" id="purpose" class="form-input" placeholder=" " required>
+                <label for="purpose" class="form-label">Purpose</label>
+            </div>
+
+            <button type="submit" class="submit-btn">
+        Place Order <span class="sparkle">✨</span>
+      </button>
+        </form>
+    </div>
+</body>
+
+</html>
